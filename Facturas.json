@@ -1,0 +1,28 @@
+{
+  "facturas": [
+    {
+      "nombre": "Juan Perez",
+      "cedula": "1234567890",
+      "factura": "F001",
+      "valor": 100.50
+    },
+    {
+      "nombre": "Ana Gomez",
+      "cedula": "0987654321",
+      "factura": "F002",
+      "valor": 200.75
+    },
+    {
+      "nombre": "Luis Diaz",
+      "cedula": "1122334455",
+      "factura": "F003",
+      "valor": 150.00
+    },
+    {
+      "nombre": "Marta Ruiz",
+      "cedula": "5566778899",
+      "factura": "F004",
+      "valor": 300.20
+    }
+  ]
+}
